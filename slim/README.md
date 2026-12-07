@@ -22,7 +22,7 @@ Parma, Emilia Romagna, Italia | July 2023 - July 2024
 - Drove DevOps adoption using Bicep, GitHub Actions/Azure DevOps YAML, and CI/CD patterns; standardized IaC and deployment practices across teams.
 
 ### Backend Team Leader & Cloud Developer | Agic Cloud
-Parma, Italy | March 2022 - July 2023
+Parma, Italy | February 2022 - July 2023
 - Delivered end-to-end cloud-native and full-stack solutions for large enterprise customers, including Enel, in collaboration with Microsoft Consulting Services, covering frontend, backend, databases, and Infrastructure as Code.
 - Built proof of concepts and technical demonstrations to showcase Azure capabilities, using modern technologies such as Bicep, Blazor, .NET, Azure DevOps, and GitHub Actions.
 - Developed and deployed a custom three-tier containerized application on Azure Kubernetes Service using GitHub Actions, Bicep, Helm, Chaos Mesh, and Azure Load Testing, with Prometheus and Grafana for monitoring and observability.
